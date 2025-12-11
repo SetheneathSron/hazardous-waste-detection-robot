@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Expired cosmetics', 'Expired tablets', 'Syringe', 'Used batteries']
+
+roboflow:
+  workspace: setheneath
+  project: hazardous_waste_yolo
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/setheneath/hazardous_waste_yolo/dataset/4

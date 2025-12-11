@@ -1,0 +1,10 @@
+# Ignore YOLO model weights
+*.pt
+*.onnx
+
+# Ignore cache files
+*.cache
+__pycache__/
+
+# Ignore training artifacts
+runs/
